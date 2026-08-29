@@ -69,7 +69,6 @@ Building web platforms, Windows software, and Discord automation.
 | --- | --- | --- |
 | **SpotX Optimizer** | Windows gaming & security suite with service/UI privilege separation | C#, .NET 10, WebView2, React |
 | **SpotX Bot** | Management bot for the SpotX Discord (tickets, vouch system, welcome) | Node.js, discord.js v14 |
-| **Core Lunex** | Multi-purpose Discord bot: verification, tickets, branding | Node.js, discord.js v14 |
 
 ---
 
