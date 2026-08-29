@@ -70,14 +70,6 @@ Building web platforms, Windows software, and Discord automation.
 | **SpotX Optimizer** | Windows gaming & security suite with service/UI privilege separation | C#, .NET 10, WebView2, React |
 | **SpotX Bot** | Management bot for the SpotX Discord (tickets, vouch system, welcome) | Node.js, discord.js v14 |
 | **Core Lunex** | Multi-purpose Discord bot: verification, tickets, branding | Node.js, discord.js v14 |
-| **KingCars** | Sports car rental platform with booking, invoicing & PDF contracts | HTML, CSS, JavaScript, Supabase |
-
----
-
-## GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=Azad0008&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a277ff&icon_color=5865F2&rank_icon=github" height="170" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=Azad0008&theme=tokyonight&hide_border=true&background=0d1117&ring=a277ff&fire=5865F2&currStreakLabel=a277ff" height="170" alt="GitHub streak" />
 
 ---
 
